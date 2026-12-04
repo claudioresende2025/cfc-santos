@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Editor de Sites | Autoescolas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./editor.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand-head">
+        <p class="eyebrow">Sites</p>
+        <h1>Editor de Autoescolas</h1>
+      </div>
+
+      <label class="field">
+        <span>Site atual</span>
+        <select id="clientSelect"></select>
+      </label>
+
+      <div class="row-actions">
+        <button type="button" id="reloadBtn" class="btn btn-ghost">Recarregar</button>
+        <button type="button" id="previewBtn" class="btn btn-ghost">Abrir site</button>
+      </div>
+
+      <hr />
+
+      <form id="brandForm" class="form">
+        <label class="field">
+          <span>Nome curto</span>
+          <input id="nomeCurto" required />
+        </label>
+        <label class="field">
+          <span>Nome completo</span>
+          <input id="nomeCompleto" required />
+        </label>
+        <label class="field">
+          <span>Nome comercial</span>
+          <input id="nomeComercial" required />
+        </label>
+        <label class="field">
+          <span>Cidade</span>
+          <input id="cidade" required />
+        </label>
+        <label class="field">
+          <span>Telefone (exibição)</span>
+          <input id="telefoneDisplay" required />
+        </label>
+        <label class="field">
+          <span>WhatsApp (só números, com DDI)</span>
+          <input id="telefoneE164" required placeholder="5531999999999" />
+        </label>
+        <label class="field">
+          <span>Endereço completo</span>
+          <textarea id="endereco" rows="3" required></textarea>
+        </label>
+        <label class="field">
+          <span>Endereço curto</span>
+          <input id="enderecoCurto" required />
+        </label>
+        <div class="grid-2">
+          <label class="field">
+            <span>Nota Google</span>
+            <input id="notaGoogle" required />
+          </label>
+          <label class="field">
+            <span>Nº avaliações</span>
+            <input id="totalAvaliacoes" required />
+          </label>
+        </div>
+        <label class="field">
+          <span>Horário destaque</span>
+          <input id="horarioDestaque" required placeholder="20h" />
+        </label>
+
+        <p class="section-label">Cores da marca</p>
+        <div class="colors">
+          <label class="color-field"><span>Azul</span><input type="color" id="blue" /></label>
+          <label class="color-field"><span>Azul escuro</span><input type="color" id="blueDark" /></label>
+          <label class="color-field"><span>Navy</span><input type="color" id="navy" /></label>
+          <label class="color-field"><span>Amarelo</span><input type="color" id="yellow" /></label>
+          <label class="color-field"><span>Amarelo hover</span><input type="color" id="yellowHover" /></label>
+        </div>
+
+        <label class="field">
+          <span>Nova logo (PNG/JPG)</span>
+          <input type="file" id="logoFile" accept="image/png,image/jpeg" />
+        </label>
+        <img id="logoPreview" class="logo-preview" alt="Prévia da logo" hidden />
+
+        <div class="save-actions">
+          <button type="submit" class="btn btn-primary" id="saveBtn">Salvar neste site</button>
+          <button type="button" class="btn btn-secondary" id="saveAsBtn">Salvar como nova pasta…</button>
+        </div>
+      </form>
+
+      <p id="status" class="status" role="status"></p>
+    </aside>
+
+    <main class="preview-pane">
+      <div class="preview-bar">
+        <strong id="previewTitle">Prévia</strong>
+        <span>Alterações aparecem após salvar</span>
+      </div>
+      <iframe id="previewFrame" title="Prévia do site"></iframe>
+    </main>
+  </div>
+  <script src="./editor.js"></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+{
+  "name": "sites-autoescolas",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Editor local e sites de autoescolas",
+  "scripts": {
+    "editor": "node template/server.mjs",
+    "start": "node template/server.mjs"
+  }
+}

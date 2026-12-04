@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img">
+  <rect width="64" height="64" rx="10" fill="#0a2463"/>
+  <path d="M18 44c6-2 10-8 10-14 0-7-4-12-10-14 8 1 18 6 22 14 4 8 2 18-4 24" fill="none" stroke="#ffe600" stroke-width="7" stroke-linecap="round"/>
+  <rect x="28" y="18" width="24" height="8" rx="1" fill="#ffe600"/>
+  <text x="31" y="25" font-family="Arial Black, Arial, sans-serif" font-size="6" font-weight="700" fill="#12141a">AUTO</text>
+</svg>

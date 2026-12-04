@@ -1,0 +1,20 @@
+{
+  "nomeCurto": "CFC Santos",
+  "nomeCompleto": "Centro de Formação de Condutores Santos",
+  "nomeComercial": "Auto Escola Santos",
+  "cidade": "Conselheiro Lafaiete - MG",
+  "telefoneDisplay": "(31) 3763-1888",
+  "telefoneE164": "553137631888",
+  "endereco": "Av. Prof. Manoel Martins, 120 - Centro, Conselheiro Lafaiete - MG, 36400-000",
+  "enderecoCurto": "Av. Prof. Manoel Martins",
+  "notaGoogle": "4,4",
+  "totalAvaliacoes": "49",
+  "horarioDestaque": "20h",
+  "cores": {
+    "blue": "#0033A0",
+    "blueDark": "#002270",
+    "navy": "#06133B",
+    "yellow": "#FFE600",
+    "yellowHover": "#E6CF00"
+  }
+}
